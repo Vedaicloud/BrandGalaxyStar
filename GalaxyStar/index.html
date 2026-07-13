@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GalaxyStar - Cosmic Affiliate Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">GalaxyStar</div>
+        
+        <button class="secret-admin-btn" onclick="openAdminModal()" title="System Core">❖</button>
+    </header>
+
+    <main class="container">
+        <section class="products-grid" id="products-grid">
+            </section>
+    </main>
+
+    <div class="admin-modal" id="adminModal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeAdminModal()">&times;</span>
+            
+            <div id="login-section">
+                <h2>Admin Verification</h2>
+                <div class="input-group">
+                    <input type="password" id="admin-password" placeholder="Enter Admin Password...">
+                </div>
+                <button class="action-btn" onclick="verifyAdmin()">Verify Identity</button>
+            </div>
+
+            <div id="upload-section" style="display: none;">
+                <h2>🚀 Add Affiliate Product</h2>
+                <div class="input-group">
+                    <input type="text" id="prod-name" placeholder="Product Name">
+                </div>
+                <div class="input-group">
+                    <input type="text" id="prod-img" placeholder="Paste Image URL (HTTPS)">
+                </div>
+                <div class="input-group">
+                    <input type="text" id="prod-link" placeholder="Paste Amazon Affiliate Link">
+                </div>
+                <button class="action-btn upload" onclick="addNewProduct()">Publish Product</button>
+
+                <hr class="modal-divider">
+
+                <h2>🛠️ Manage / Delete Products</h2>
+                <div id="admin-product-list" class="admin-prod-list">
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
